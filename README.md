@@ -11,7 +11,7 @@ Built with **FastAPI, React, TypeScript, and Groq-powered LLM integration**, the
 
 ---  
  
-## ✨ Key Features
+## ✨ Key Features 
  
 ### 📄 1. Financial Document Processing
 - Upload and process supported financial documents.
