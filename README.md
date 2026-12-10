@@ -3,7 +3,7 @@
 
 Live Demo: https://financial-document-intelligence-1-ihzp.onrender.com/
      
-**Turn complex financial documents into actionable insights.**
+**Turn complex financial documents into actionable insights.** 
 
 Financial Document Intelligence is an AI-powered application designed to help users interact with financial documents, retrieve relevant information, extract key financial metrics, and compare multiple documents through a conversational interface.
 
