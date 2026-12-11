@@ -7,7 +7,7 @@ Live Demo: https://financial-document-intelligence-1-ihzp.onrender.com/
 
 Financial Document Intelligence is an AI-powered application designed to help users interact with financial documents, retrieve relevant information, extract key financial metrics, and compare multiple documents through a conversational interface.
 
-Built with **FastAPI, React, TypeScript, and Groq-powered LLM integration**, the project combines document processing, hybrid retrieval, and Retrieval-Augmented Generation (RAG) to make financial information easier to explore and understand.
+Built with **FastAPI, React, TypeScript, and Groq-powered LLM integration**, the project combines document processing, hybrid retrieval, and Retrieval-Augmented Generation (RAG) to make financial information easier to explore and understand. 
 
 ---  
  
